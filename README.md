@@ -1,6 +1,8 @@
 # Portfolio
 
-A single-page site describing selected projects. Built with React, TypeScript, and Vite.
+Personal site about my projects.
+
+Built with React, TypeScript, Tailwind CSS, and Vite.
 
 ```bash
 npm install
