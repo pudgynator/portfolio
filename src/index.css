@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Figtree", "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
+  --color-bg: #f3efe7;
+  --color-ink: #1c1915;
+  --color-muted: #5e574e;
+  --color-line: #ddd4c6;
+  --color-accent: #1e4d3a;
+  --color-accent-deep: #16382b;
+  --color-paper: #fffcf8;
+}
