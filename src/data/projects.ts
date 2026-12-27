@@ -46,8 +46,36 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: "habit-tracker",
+    id: "face-search",
     index: "02",
+    title: "Face recognition",
+    kind: "Full-stack",
+    summary:
+      "A web app that finds every photo of one person in a collection. Upload a photo of a face and it returns the matching photos, ranked by similarity.",
+    points: [
+      "A Python service detects faces and turns each one into a 512-number embedding with the EdgeFace model",
+      "Embeddings are stored in PostgreSQL with pgvector and compared by cosine similarity",
+      "The similarity threshold is adjustable in the interface, without running the search again",
+      "Deployed on Cloudflare: a Worker handles login and wakes a container that sleeps when idle",
+    ],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "FastAPI",
+      "PyTorch",
+      "PostgreSQL + pgvector",
+      "Cloudflare Workers",
+      "R2",
+    ],
+    links: [
+      { label: "Live demo (login on request)", href: "https://face-search.mariadobrydnyk.com" },
+      { label: "Source", href: "https://github.com/pudgynator/face-search" },
+    ],
+  },
+  {
+    id: "habit-tracker",
+    index: "03",
     title: "Habit tracker",
     kind: "Frontend",
     summary:
@@ -71,7 +99,7 @@ export const projects: Project[] = [
   },
   {
     id: "ws-chat",
-    index: "03",
+    index: "04",
     title: "WebSocket chat",
     kind: "Full-stack",
     summary:
@@ -91,7 +119,7 @@ export const projects: Project[] = [
   },
   {
     id: "nexcent",
-    index: "04",
+    index: "05",
     title: "Nexcent",
     kind: "Landing page",
     summary:
@@ -109,7 +137,7 @@ export const projects: Project[] = [
   },
   {
     id: "solus",
-    index: "05",
+    index: "06",
     title: "Solus",
     kind: "Landing page",
     summary:

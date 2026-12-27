@@ -60,7 +60,8 @@ function App() {
           </h1>
           <p className="col-span-12 max-w-[36rem] text-[20px] leading-[1.45] md:col-span-6 md:col-start-4">
             Third-year computer science student at NUWEE, focusing on full-stack
-            web development. The projects below are practice: authenticated chat
+            web development. The projects below are practice: face search with a machine learning
+            model and a vector database, authenticated chat
             with its own API, state and dates in a habit tracker, sockets in a
             smaller chat, and layout work in static pages.
           </p>
