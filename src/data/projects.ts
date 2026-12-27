@@ -69,8 +69,14 @@ export const projects: Project[] = [
       "R2",
     ],
     links: [
-      { label: "Live demo (login on request)", href: "https://face-search.mariadobrydnyk.com" },
-      { label: "Source", href: "https://github.com/pudgynator/face-search" },
+      { 
+        label: "Live demo (login on request)", 
+        href: "https://face-search.mariadobrydnyk.com" 
+      },
+      { 
+        label: "Repository", 
+        href: "https://github.com/pudgynator/face-search" 
+      },
     ],
   },
   {
